@@ -7,6 +7,17 @@ their choices, constraints, time horizon, and the comparison. Separate model
 assumptions, accounting identities, empirical findings, and value judgments.
 Date current figures and policy claims.
 
+## Field map
+
+Economics → Microeconomics → Game theory → Economic history\
+Economics → Microeconomics → Behavioral economics → Labor, public, development → Econometrics\
+Economics → Finance and money → Macroeconomics → Environmental and resource economics\
+Economics → Microeconomics → Environmental and resource economics → Econometrics
+
+For a fuel tax, shift the supply curve to predict the price change. Then
+plot prices in taxed and comparison regions before and after the change
+to examine whether their earlier trends support the comparison.
+
 ## Ways to show the idea
 
 For a new curve, work through a few values and explain its axes and units.

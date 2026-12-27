@@ -7,6 +7,20 @@ Check the needed operation or assumption at the point of use. Keep expressions,
 equations, identities, approximations, and theorems distinct. Put hypotheses
 beside the claim and state the permitted inputs.
 
+## Field map
+
+Mathematics → Arithmetic and algebra → Calculus → Optimization and numerical math\
+Mathematics → Geometry and trigonometry → Calculus → Differential equations and dynamics\
+Mathematics → Linear algebra → Differential equations and dynamics → Optimization and numerical math\
+Mathematics → Probability → Statistics and inference → Discrete and abstract mathematics\
+Mathematics → Arithmetic and algebra → Calculus → Analysis and topology
+
+For $|x|<1$, shift and subtract partial sums, then take the limit to show
+why the geometric
+series sums to $1/(1-x)$. Then differentiate the power series inside that
+interval to obtain $1+2x+3x^2+\cdots=1/(1-x)^2$. Plot partial sums against
+the rational functions to see how convergence slows near $x=1$.
+
 ## Ways to show the idea
 
 Use graphs for variation, diagrams for structure, and worked notation for the

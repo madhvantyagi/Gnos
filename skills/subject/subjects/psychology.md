@@ -5,6 +5,16 @@ Distinguish reliability from validity, a sample from its population, and
 association from causation. Do not infer a stable trait or diagnosis from one
 response.
 
+## Field map
+
+Psychology → Biological psychology → Cognition and learning → Development\
+Psychology → Social and personality → Cognition and learning → Research methods\
+Psychology → Biological psychology → Clinical psychology → Research methods
+
+For a recall task, plot accuracy against delay to compare retention.
+Then align the same trials with a timeline of sleep stages to investigate
+whether sleep patterns covary with recall.
+
 ## Ways to show the idea
 
 Use experiment diagrams, timelines, and measured distributions. Use
