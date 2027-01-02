@@ -14,6 +14,8 @@ class SubjectRouteTests(unittest.TestCase):
     def load_catalog(self):
         self.assertTrue(SCRIPT.is_file(), "Subject discovery is not implemented")
         spec = importlib.util.spec_from_file_location("subject_catalog_test", SCRIPT)
+        if spec is None or spec.loader is None:
+            self.fail("Cannot load subject catalog")
         module = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(module)
         return module
@@ -30,6 +32,23 @@ class SubjectRouteTests(unittest.TestCase):
                 self.assertEqual([entry["section"] for entry in data[subject]["subfields"]], sections)
                 self.assertEqual(data[subject]["guide"], str(path.relative_to(ROOT)))
         catalog.validate_catalog(data)
+
+    def test_field_maps_connect_every_catalog_section(self):
+        for subject, record in self.load_catalog().load_catalog().items():
+            with self.subTest(subject=subject):
+                guide = (ROOT / record["guide"]).read_text()
+                _, heading, body = guide.partition("## Field map\n")
+                self.assertTrue(heading, "Missing field map")
+                paths, example = body.strip().split("\n\n", 1)
+                title = guide.splitlines()[0][2:]
+                fields = set()
+                for line in paths.splitlines():
+                    nodes = line.rstrip("\\").split(" → ")
+                    self.assertEqual(nodes[0], title)
+                    self.assertGreaterEqual(len(nodes), 3)
+                    fields.update(nodes[1:])
+                self.assertEqual(fields, {row["section"] for row in record["subfields"]})
+                self.assertTrue(example.partition("## ")[0].strip())
 
     def test_ambiguous_names_keep_candidates_from_both_fields(self):
         catalog = self.load_catalog()

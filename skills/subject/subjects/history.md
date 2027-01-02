@@ -12,6 +12,17 @@ Separate what it records from what is inferred. Bias changes how a source can
 be used; it does not automatically make it useless. Explain conditions,
 triggers, choices, and consequences without making the later outcome inevitable.
 
+## Field map
+
+History → Political / institutional → Social / cultural → Economic / labor\
+History → Intellectual / religious → Social / cultural → Political / institutional\
+History → Global / comparative → Gender / race / empire → Economic / labor\
+History → Environmental / medical → Global / comparative → Historiography / methods
+
+For one strike, order union notices and government orders on a timeline
+to test which came first. Then compare pay records across occupations to
+see whose wages changed after the settlement.
+
 ## Ways to show the idea
 
 Use dated maps, timelines, source excerpts, images, and evidence tables.

@@ -6,6 +6,16 @@ vector shapes, derivatives, or code only where they enter the explanation.
 Keep training, validation, and test data separate. A generated example is not
 an evaluation result; date benchmark claims and state their conditions.
 
+## Field map
+
+Artificial intelligence → Search and planning → Knowledge and reasoning → Agents and robotics\
+Artificial intelligence → Machine learning → Neural networks and optimization → Language models and transformers\
+Artificial intelligence → Reinforcement learning foundations → Policy optimization and language-model post-training → Agents and robotics
+
+For a robot in a maze, mark the shortest route on a search graph with known
+edge costs. Then color each cell by its learned value to show how a policy
+can favor a safer route when movement is uncertain.
+
 ## Ways to show the idea
 
 Use [Excalidraw](../../excalidraw/SKILL.md) for data paths and boundaries,

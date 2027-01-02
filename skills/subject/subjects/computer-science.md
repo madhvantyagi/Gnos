@@ -7,6 +7,20 @@ Name inputs, outputs, state, and failure assumptions. Develop a small working
 case before adding an abstraction. A passing run is evidence about that run;
 use an invariant or argument for a claim over all inputs.
 
+## Field map
+
+Computer science → Programming → Data structures → Algorithms\
+Computer science → Programming → Systems and operating systems → Networks and distributed systems\
+Computer science → Relational data and queries → Transactions and storage\
+Computer science → Theory and languages → Algorithms → Data structures\
+Computer science → AI and machine learning → Algorithms → Programming\
+Computer science → APIs and software design → Networks and distributed systems → Programming\
+Computer science → Security → Programming → APIs and software design
+
+For a shortest-path search, highlight the next vertex on a weighted graph
+to explain the choice. Then trace the priority queue to show how the data
+structure implements that choice.
+
 ## Ways to show the idea
 
 Use [Excalidraw](../../excalidraw/SKILL.md) for structure and boundaries,

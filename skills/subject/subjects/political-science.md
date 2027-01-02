@@ -4,6 +4,16 @@ Identify the jurisdiction, period, actors, rule, and claim. Distinguish formal
 rules from practice, state from government, and normative arguments from
 empirical claims. Explain competing positions fairly and weigh their evidence.
 
+## Field map
+
+Political science → Political theory → Comparative politics → Political behavior\
+Political science → Comparative politics → Public policy and administration → Research methods\
+Political science → International relations → Comparative politics → Public policy and administration
+
+For one election, tabulate votes and seats under two electoral rules to
+isolate the effect of the rules. Then plot turnout by district to examine
+who participated in the vote.
+
 ## Ways to show the idea
 
 Use [Excalidraw](../../excalidraw/SKILL.md) for authority and implementation

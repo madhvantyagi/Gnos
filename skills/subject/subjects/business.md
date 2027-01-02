@@ -4,6 +4,15 @@ Identify the decision owner, objective, alternatives, constraints, and time
 horizon. Separate observed results from forecasts and stated assumptions.
 One successful company case does not establish a universal strategy.
 
+## Field map
+
+Business → Strategy → Operations → Marketing\
+Business → Strategy → Organizations → Marketing\
+Business → Operations → Finance and entrepreneurship → Strategy
+
+For a product launch, plot orders by week to show demand. Then draw the
+production queue for those weeks to identify which station limits deliveries.
+
 ## Ways to show the idea
 
 Use [Excalidraw](../../excalidraw/SKILL.md) for fixed process and responsibility

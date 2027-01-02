@@ -7,6 +7,18 @@ and approximation before calculating. Develop a qualitative prediction, then
 check units, sign, and a limiting case. Distinguish a model prediction from a
 measurement and state when the approximation fails.
 
+## Field map
+
+Physics → Mechanics → Oscillations and waves → Optics\
+Physics → Mechanics → Electricity and magnetism → Oscillations and waves\
+Physics → Thermodynamics → Quantum physics → Experimental physics\
+Physics → Mechanics → Relativity → Electricity and magnetism\
+Physics → Experimental physics → Computational physics → Mechanics
+
+For a swinging pendulum, draw the tangential force at one angle to predict
+the acceleration. Then plot angle against time to show how that restoring
+force produces repeated motion.
+
 ## Ways to show the idea
 
 Use diagrams for setup, graphs for quantities, and equations for their relation.

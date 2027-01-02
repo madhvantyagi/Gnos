@@ -5,6 +5,15 @@ before algebra. Distinguish steady state from equilibrium, and conversion from
 selectivity. Supply chemistry only where bonding, reactions, or equilibrium
 blocks the explanation.
 
+## Field map
+
+Chemical engineering → Material and energy balances → Thermodynamics → Transport phenomena → Reaction engineering\
+Chemical engineering → Material and energy balances → Thermodynamics → Separations → Process design and control
+
+For a heated reactor, label inlet and outlet streams to account for energy.
+Then plot temperature along the reactor to locate hot spots the overall
+balance can hide.
+
 ## Ways to show the idea
 
 Use [Excalidraw](../../excalidraw/SKILL.md) for fixed streams and control volumes,

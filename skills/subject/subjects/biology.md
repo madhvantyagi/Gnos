@@ -8,6 +8,16 @@ mechanism through causes and constraints; avoid saying that a cell or organism
 changes because it wants or needs to. A diagram of a mechanism and the evidence
 that established it have different jobs.
 
+## Field map
+
+Biology → Molecular biology / biochemistry → Genetics and genomics → Cell structure and transport → Physiology\
+Biology → Genetics and genomics → Molecular biology / biochemistry → Development and cell differentiation\
+Biology → Evolution → Ecology → Microbiology and host interaction → Experimental / quantitative biology
+
+For one enzyme mutation, align the two sequences to locate the substitution.
+Then plot reaction rate against substrate concentration for both variants to
+see whether the change affects activity.
+
 ## Ways to show the idea
 
 Use labeled images for anatomy and observed structure, diagrams for pathways,

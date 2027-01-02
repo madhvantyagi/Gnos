@@ -5,6 +5,15 @@ Separate cash from accrual profit, assets from expenses, and estimates from
 errors. Debits and credits name sides of an entry; whether they increase an
 account depends on the account type.
 
+## Field map
+
+Accounting → Financial accounting → Managerial and cost accounting → Audit and controls\
+Accounting → Financial accounting → Tax and reporting
+
+For one credit sale, trace the journal entry into receivables to show when
+revenue is recognized. Then match the invoice to a shipping record on a
+timeline to test whether the sale belongs in that period.
+
 ## Ways to show the idea
 
 Use exact tables for journals, ledgers, and statements. Carry one amount through
